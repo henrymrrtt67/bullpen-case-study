@@ -7,10 +7,7 @@ Bullpen reads 180 Australian news feeds every 15 minutes, groups articles about 
 tags each one by **who owns the outlet**. For any story you can see which media groups covered it and, more
 tellingly, which didn't.
 
-<!-- Screenshots: replace with your own captures -->
-| Front page | Story comparison | Coverage gaps |
-|---|---|---|
-| ![Front page](images/front-page.png) | ![Story](images/story.png) | ![Coverage gaps](images/gaps.png) |
+![Bullpen front page: area picker map and the most widely covered stories, each with a bar showing which owners covered it](images/front-page.png)
 
 ## Why I built it
 
@@ -33,6 +30,8 @@ major group covered something except one.
   which is how a sale or merger shows up.
 - **Freemium subscriptions**: the news is free; subscribers pay for the analysis.
 
+![Coverage gaps page: for each owner, how many widely covered stories in the last 48 hours none of its outlets ran](images/gaps.png)
+
 ## Interesting problems
 
 ### Grouping stories without the article text
@@ -50,6 +49,8 @@ Two failure modes shaped the design:
 - **Syndication.** One regional network can run the same story in 40+ papers. Counted naively, its words look
   common and stop other outlets' versions from joining. Rarity is measured over *distinct* headlines, and identical
   syndicated headlines are always one story.
+
+![A grouped story: 14 articles from 8 outlets in columns by owner, with the owners that didn't run it listed under "Not seen from"](images/story.png)
 
 ### Classifying sport by state
 
